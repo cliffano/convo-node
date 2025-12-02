@@ -10,7 +10,7 @@
   ],
   "main": "./lib/cli.js",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.16.0",
+    "@modelcontextprotocol/sdk": "^1.24.0",
     "bagofcli": "^2.4.1"
   },
   "devDependencies": {
